@@ -1,6 +1,7 @@
 ShakingPix
 
-A cross platform sliedeshow, made with FreePascal: http://www.freepascal.org/ 
+A cross platform sliedeshow, made with:
+FreePascal: http://www.freepascal.org/ 
 Lazarus: http://www.lazarus-ide.org/ 
 BGRABitmap (package BGLControls): https://github.com/bgrabitmap/lazpaint/tree/master/bgrabitmap
 
